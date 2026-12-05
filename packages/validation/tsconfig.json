@@ -1,0 +1,7 @@
+{
+  "extends": "@originverse/configuration/typescript/node.json",
+  "compilerOptions": {
+    "noEmit": true
+  },
+  "include": ["src", "tests", "*.ts", "*.mjs"]
+}

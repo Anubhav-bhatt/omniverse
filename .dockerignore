@@ -1,0 +1,15 @@
+# Keep build contexts small and free of secrets.
+**/node_modules
+**/.next
+**/dist
+**/coverage
+**/playwright-report
+**/test-results
+**/*.tsbuildinfo
+**/.env
+**/.env.*
+!**/.env.example
+.git
+.github
+apps/api/src/generated
+documentation

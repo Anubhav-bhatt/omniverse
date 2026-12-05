@@ -1,0 +1,16 @@
+// Originverse database schema.
+//
+// Phase 01 intentionally defines no business models. The knowledge hierarchy, users,
+// communities, chapters, translations and governance schemas are designed in later phases.
+// Connection settings live in prisma.config.ts (Prisma ORM 7), not in this file.
+
+generator client {
+  provider            = "prisma-client"
+  output              = "../src/generated/prisma"
+  moduleFormat        = "esm"
+  importFileExtension = "js"
+}
+
+datasource db {
+  provider = "postgresql"
+}

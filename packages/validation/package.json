@@ -1,0 +1,35 @@
+{
+  "name": "@originverse/validation",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Zod runtime schemas for the Originverse API contracts.",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc --project tsconfig.build.json",
+    "dev": "tsc --project tsconfig.build.json --watch --preserveWatchOutput",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test:unit": "vitest run"
+  },
+  "dependencies": {
+    "@originverse/types": "workspace:*",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@originverse/configuration": "workspace:*",
+    "@types/node": "catalog:",
+    "eslint": "catalog:",
+    "typescript": "catalog:",
+    "vitest": "catalog:"
+  }
+}

@@ -1,0 +1,31 @@
+/*
+ * Tailwind CSS v4 theme mapping for the Originverse design tokens.
+ * Import after `tailwindcss` and `tokens.css`. Tailwind's default palette is removed so that
+ * only semantic, theme-aware colours can be used (`bg-canvas`, `text-fg`, `border-line`, ...).
+ */
+
+@theme inline {
+  --color-*: initial;
+  --color-transparent: transparent;
+  --color-current: currentColor;
+  --color-canvas: var(--ov-color-canvas);
+  --color-surface: var(--ov-color-surface);
+  --color-fg: var(--ov-color-fg);
+  --color-fg-muted: var(--ov-color-fg-muted);
+  --color-line: var(--ov-color-line);
+  --color-accent: var(--ov-color-accent);
+  --color-focus: var(--ov-color-focus);
+  --color-positive: var(--ov-color-positive);
+  --color-critical: var(--ov-color-critical);
+
+  --font-sans: var(--ov-font-sans);
+  --font-serif: var(--ov-font-serif);
+  --font-mono: var(--ov-font-mono);
+
+  --radius-sm: var(--ov-radius-sm);
+  --radius-md: var(--ov-radius-md);
+  --radius-lg: var(--ov-radius-lg);
+
+  --default-transition-duration: var(--ov-motion-duration-base);
+  --default-transition-timing-function: var(--ov-motion-ease-standard);
+}

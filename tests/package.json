@@ -1,0 +1,21 @@
+{
+  "name": "@originverse/e2e",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Cross-application end-to-end and accessibility tests (Playwright).",
+  "type": "module",
+  "scripts": {
+    "test": "playwright test",
+    "install:browsers": "playwright install --with-deps chromium",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "catalog:",
+    "@originverse/configuration": "workspace:*",
+    "@playwright/test": "catalog:",
+    "@types/node": "catalog:",
+    "eslint": "catalog:",
+    "typescript": "catalog:"
+  }
+}

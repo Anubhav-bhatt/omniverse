@@ -1,0 +1,7 @@
+{
+  "extends": "@originverse/configuration/typescript/react.json",
+  "compilerOptions": {
+    "types": ["node"]
+  },
+  "include": ["src", "tests", "*.ts", "*.mjs"]
+}

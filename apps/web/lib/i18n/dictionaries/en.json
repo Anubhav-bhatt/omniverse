@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "siteName": "Originverse",
+    "title": "Originverse",
+    "description": "Understand any subject from its origin, through its historical evolution, to its present state and potential future.",
+    "tagline": "Everything has an origin."
+  },
+  "accessibility": {
+    "skipToContent": "Skip to main content"
+  },
+  "theme": {
+    "label": "Theme",
+    "system": "System",
+    "light": "Light",
+    "dark": "Dark"
+  },
+  "foundation": {
+    "eyebrow": "Phase 01 · Engineering foundation",
+    "title": "Foundation environment",
+    "description": "This temporary page verifies the engineering foundation — rendering, theming, localization and connectivity to the Originverse API. It is not the Originverse interface."
+  },
+  "systemStatus": {
+    "heading": "System status",
+    "api": "API",
+    "database": "Database",
+    "checkedAt": "Last checked",
+    "recheck": "Check again",
+    "checking": "Checking…",
+    "states": {
+      "operational": "Operational",
+      "unavailable": "Unavailable",
+      "ready": "Ready",
+      "not_ready": "Not ready",
+      "unknown": "Unknown"
+    }
+  },
+  "states": {
+    "loading": "Loading…",
+    "errorTitle": "Something went wrong",
+    "errorDescription": "An unexpected error occurred while displaying this page.",
+    "retry": "Try again",
+    "notFoundTitle": "Page not found",
+    "notFoundDescription": "The page you are looking for does not exist.",
+    "backHome": "Return to the start"
+  },
+  "footer": {
+    "note": "Originverse — Everything has an origin."
+  }
+}

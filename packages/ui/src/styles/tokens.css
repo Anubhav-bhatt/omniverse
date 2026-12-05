@@ -1,0 +1,60 @@
+/*
+ * Originverse design tokens — PROVISIONAL (Phase 01).
+ *
+ * Framework-agnostic CSS custom properties. These values exist to prove the token pipeline
+ * (themes, contrast, motion preferences); the definitive "Intellectual Minimalism" identity is
+ * designed in Phase 03 and will replace them without changing consumers, because components
+ * only ever reference semantic token names.
+ *
+ * Theming: `light-dark()` resolves each colour from the active `color-scheme`, which follows the
+ * operating system unless `<html data-theme="light|dark">` overrides it.
+ */
+
+:root {
+  color-scheme: light dark;
+
+  /* Colour — semantic roles (all text pairs meet WCAG 2.2 AA contrast on canvas and surface). */
+  --ov-color-canvas: light-dark(#fafaf7, #0f1012);
+  --ov-color-surface: light-dark(#ffffff, #17181b);
+  --ov-color-fg: light-dark(#1a1a1a, #ecece8);
+  --ov-color-fg-muted: light-dark(#4a4a46, #a9a9a3);
+  --ov-color-line: light-dark(#d9d9d2, #2c2e33);
+  --ov-color-accent: light-dark(#2b4c7e, #8fb0e6);
+  --ov-color-focus: light-dark(#1f5fbf, #9cc3ff);
+  --ov-color-positive: light-dark(#1f6f43, #6fcf97);
+  --ov-color-critical: light-dark(#a1271f, #f28b82);
+
+  /* Typography — system stacks until the Phase 03 typefaces are selected. */
+  --ov-font-sans:
+    ui-sans-serif, system-ui, -apple-system, "Segoe UI", "Noto Sans", Roboto, "Helvetica Neue",
+    Arial, sans-serif;
+  --ov-font-serif: ui-serif, Georgia, "Noto Serif", Cambria, "Times New Roman", Times, serif;
+  --ov-font-mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace;
+
+  /* Shape */
+  --ov-radius-sm: 0.25rem;
+  --ov-radius-md: 0.5rem;
+  --ov-radius-lg: 1rem;
+
+  /* Motion — every animation must use these so reduced-motion preferences apply globally. */
+  --ov-motion-duration-fast: 120ms;
+  --ov-motion-duration-base: 200ms;
+  --ov-motion-duration-slow: 400ms;
+  --ov-motion-ease-standard: cubic-bezier(0.2, 0, 0, 1);
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --ov-motion-duration-fast: 0ms;
+    --ov-motion-duration-base: 0ms;
+    --ov-motion-duration-slow: 0ms;
+  }
+}

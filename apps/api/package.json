@@ -1,0 +1,56 @@
+{
+  "name": "@originverse/api",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Originverse REST API (Express modular monolith).",
+  "type": "module",
+  "files": [
+    "dist",
+    "prisma",
+    "prisma.config.ts"
+  ],
+  "scripts": {
+    "postinstall": "prisma generate",
+    "dev": "tsx watch --clear-screen=false --env-file-if-exists=.env src/server.ts | pino-pretty",
+    "build": "prisma generate && tsc --project tsconfig.build.json",
+    "start": "node --env-file-if-exists=.env --enable-source-maps dist/server.js",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test:unit": "vitest run --project unit",
+    "test:integration": "vitest run --project integration",
+    "db:generate": "prisma generate",
+    "db:migrate": "prisma migrate dev",
+    "db:migrate:deploy": "prisma migrate deploy",
+    "db:status": "prisma migrate status",
+    "db:reset": "tsx --env-file-if-exists=.env scripts/reset-development-database.ts"
+  },
+  "dependencies": {
+    "@asteasolutions/zod-to-openapi": "catalog:",
+    "@originverse/types": "workspace:*",
+    "@originverse/validation": "workspace:*",
+    "@prisma/adapter-pg": "catalog:",
+    "@prisma/client": "catalog:",
+    "cors": "catalog:",
+    "express": "catalog:",
+    "express-rate-limit": "catalog:",
+    "helmet": "catalog:",
+    "pg": "catalog:",
+    "pino": "catalog:",
+    "pino-http": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@originverse/configuration": "workspace:*",
+    "@types/cors": "catalog:",
+    "@types/express": "catalog:",
+    "@types/node": "catalog:",
+    "@types/supertest": "catalog:",
+    "eslint": "catalog:",
+    "pino-pretty": "catalog:",
+    "prisma": "catalog:",
+    "supertest": "catalog:",
+    "tsx": "catalog:",
+    "typescript": "catalog:",
+    "vitest": "catalog:"
+  }
+}
